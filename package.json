@@ -1,0 +1,9 @@
+{
+  "name": "safe-skills",
+  "version": "0.1.0",
+  "description": "Scan an agent skill with NVIDIA SkillSpector before installing it with vercel-labs/skills.",
+  "bin": { "safe-skills": "safe-skills.js" },
+  "scripts": { "test": "bash test/run.sh" },
+  "dependencies": { "skills": "^1.5.11" },
+  "license": "MIT"
+}
